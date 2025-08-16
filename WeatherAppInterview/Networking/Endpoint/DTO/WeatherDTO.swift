@@ -14,7 +14,7 @@ struct WeatherDTO: Codable {
     let timezone, timezoneAbbreviation: String
     let elevation: Int
     let hourlyUnits: HourlyUnits
-    let hourly: Hourly
+    let hourly: HourlyDTO
 
     enum CodingKeys: String, CodingKey {
         case latitude, longitude
@@ -30,7 +30,7 @@ struct WeatherDTO: Codable {
 
 
 // MARK: - Hourly
-struct Hourly: Codable {
+struct HourlyDTO: Codable {
     let time: [String]
     let temperature2M: [Double]
     let weathercode: [Int]

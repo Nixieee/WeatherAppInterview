@@ -19,7 +19,7 @@ struct ForecastRequest: Endpoint {
         [
             URLQueryItem(name: "latitude", value: "\(latitude)"),
             URLQueryItem(name: "longitude", value: "\(longitude)"),
-            URLQueryItem(name: "hourly", value: "temperature_2m,weather_code,wind_speed_10m"),
+            URLQueryItem(name: "hourly", value: "temperature_2m,weathercode,windspeed_10m"),
         ]
     }
 

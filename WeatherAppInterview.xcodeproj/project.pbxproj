@@ -6,8 +6,19 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXContainerItemProxy section */
+		45BD746B2E5231120045ED03 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 457725DB2E50844100BE12BB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 457725E22E50844100BE12BB;
+			remoteInfo = WeatherAppInterview;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		457725E32E50844100BE12BB /* WeatherAppInterview.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WeatherAppInterview.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		45BD74672E5231120045ED03 /* WeatherAppInterviewTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WeatherAppInterviewTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -16,10 +27,22 @@
 			path = WeatherAppInterview;
 			sourceTree = "<group>";
 		};
+		45BD74682E5231120045ED03 /* WeatherAppInterviewTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = WeatherAppInterviewTests;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		457725E02E50844100BE12BB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		45BD74642E5231120045ED03 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -33,6 +56,7 @@
 			isa = PBXGroup;
 			children = (
 				457725E52E50844100BE12BB /* WeatherAppInterview */,
+				45BD74682E5231120045ED03 /* WeatherAppInterviewTests */,
 				457725E42E50844100BE12BB /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +65,7 @@
 			isa = PBXGroup;
 			children = (
 				457725E32E50844100BE12BB /* WeatherAppInterview.app */,
+				45BD74672E5231120045ED03 /* WeatherAppInterviewTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -70,6 +95,29 @@
 			productReference = 457725E32E50844100BE12BB /* WeatherAppInterview.app */;
 			productType = "com.apple.product-type.application";
 		};
+		45BD74662E5231120045ED03 /* WeatherAppInterviewTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 45BD746D2E5231120045ED03 /* Build configuration list for PBXNativeTarget "WeatherAppInterviewTests" */;
+			buildPhases = (
+				45BD74632E5231120045ED03 /* Sources */,
+				45BD74642E5231120045ED03 /* Frameworks */,
+				45BD74652E5231120045ED03 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				45BD746C2E5231120045ED03 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				45BD74682E5231120045ED03 /* WeatherAppInterviewTests */,
+			);
+			name = WeatherAppInterviewTests;
+			packageProductDependencies = (
+			);
+			productName = WeatherAppInterviewTests;
+			productReference = 45BD74672E5231120045ED03 /* WeatherAppInterviewTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -82,6 +130,10 @@
 				TargetAttributes = {
 					457725E22E50844100BE12BB = {
 						CreatedOnToolsVersion = 16.4;
+					};
+					45BD74662E5231120045ED03 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 457725E22E50844100BE12BB;
 					};
 				};
 			};
@@ -100,12 +152,20 @@
 			projectRoot = "";
 			targets = (
 				457725E22E50844100BE12BB /* WeatherAppInterview */,
+				45BD74662E5231120045ED03 /* WeatherAppInterviewTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		457725E12E50844100BE12BB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		45BD74652E5231120045ED03 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +182,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		45BD74632E5231120045ED03 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		45BD746C2E5231120045ED03 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 457725E22E50844100BE12BB /* WeatherAppInterview */;
+			targetProxy = 45BD746B2E5231120045ED03 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		457725EC2E50844300BE12BB /* Debug */ = {
@@ -302,6 +377,42 @@
 			};
 			name = Release;
 		};
+		45BD746E2E5231120045ED03 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7QG35T97DS;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nikolaykalchev.WeatherAppInterviewTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WeatherAppInterview.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WeatherAppInterview";
+			};
+			name = Debug;
+		};
+		45BD746F2E5231120045ED03 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 7QG35T97DS;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nikolaykalchev.WeatherAppInterviewTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WeatherAppInterview.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WeatherAppInterview";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -319,6 +430,15 @@
 			buildConfigurations = (
 				457725EF2E50844300BE12BB /* Debug */,
 				457725F02E50844300BE12BB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		45BD746D2E5231120045ED03 /* Build configuration list for PBXNativeTarget "WeatherAppInterviewTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				45BD746E2E5231120045ED03 /* Debug */,
+				45BD746F2E5231120045ED03 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

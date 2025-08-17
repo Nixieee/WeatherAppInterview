@@ -7,8 +7,8 @@
 
 import Foundation
 
-struct Location: Codable, Identifiable, Equatable {
-    let id = UUID()
+struct Location: Codable, Identifiable, Equatable, Hashable {
+    var id = UUID()
     let name: String
     let latitude: Double
     let longitude: Double

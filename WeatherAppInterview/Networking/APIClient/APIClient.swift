@@ -41,7 +41,6 @@ final class APIClient: APIClientProtocol {
         case 200...299:
             do {
                 let decoder = JSONDecoder()
-                print(String(data: data, encoding: .utf8))
                 return try decoder.decode(T.self, from: data)
             } catch {
                 print(error)
